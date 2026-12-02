@@ -2,8 +2,6 @@ const {
     defineConfig,
 } = require("eslint/config");
 
-const babelParser = require("@babel/eslint-parser");
-
 const {
     fixupConfigRules,
     fixupPluginRules,
@@ -26,8 +24,6 @@ const compat = new FlatCompat({
 module.exports = defineConfig([
     {
         languageOptions: {
-            parser: babelParser,
-
             globals: {
                 ...globals.browser,
             },
