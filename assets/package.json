@@ -44,8 +44,8 @@
         "@eslint/eslintrc": "^3.3.5",
         "@eslint/js": "^10.0.0",
         "@hotwired/stimulus": "^3.0.1",
-        "@size-limit/esbuild": "^12.0.0",
-        "@size-limit/file": "^12.0.0",
+        "@size-limit/esbuild": "^14.0.0",
+        "@size-limit/file": "^14.0.0",
         "@symfony/stimulus-testing": "^2.0.1",
         "eslint": "^10.0.0",
         "eslint-config-prettier": "^10.0.0",
@@ -55,7 +55,7 @@
         "prettier": "^3.0.0",
         "sass": "^1.57.1",
         "sass-loader": "^17.0.0",
-        "size-limit": "^12.0.1"
+        "size-limit": "^14.0.0"
     },
     "scripts": {
         "build": "babel src -d dist && yarn sass:build",
