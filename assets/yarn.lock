@@ -1726,7 +1726,7 @@
   dependencies:
     "@sinonjs/commons" "^1.7.0"
 
-"@size-limit/esbuild@12.0.1", "@size-limit/esbuild@^12.0.0":
+"@size-limit/esbuild@^12.0.0":
   version "12.0.1"
   resolved "https://registry.yarnpkg.com/@size-limit/esbuild/-/esbuild-12.0.1.tgz#447644f4e24fcee9118f162d7f996219e812ed2a"
   integrity sha512-Z6km06//90REJ30+WmMWvngG9dZnY52z3bhGxkoOwyXaAwPuQgx6ZdD1edNDABXIZMatbeMejigBPNEl4OaFsQ==
@@ -1734,19 +1734,10 @@
     esbuild "^0.27.3"
     nanoid "^5.1.6"
 
-"@size-limit/file@12.0.1":
-  version "12.0.1"
-  resolved "https://registry.yarnpkg.com/@size-limit/file/-/file-12.0.1.tgz#b8a61e2df61378e5f5accbe913a311b73aac8988"
-  integrity sha512-Kvbnz46iV7WeHaANf1HmWjXBVMU2KkCU+0xJ78FzIjZwlVKKEqy+QCZprdBMfIWrzrvYeqP4cfuzKG8z6xVivg==
-
-"@size-limit/preset-small-lib@^12.0.0":
-  version "12.0.1"
-  resolved "https://registry.yarnpkg.com/@size-limit/preset-small-lib/-/preset-small-lib-12.0.1.tgz#4605f4e82bdc20242e01b5ac20a3b7047f249e9d"
-  integrity sha512-WqA87RAzGgYOWk0K7WPbgWKlT98eDf5I0DHFD+CNwOck+Cfcchp+rh3QQNTdW5WKDjSZLqGd+rK2ZSca7DPJCg==
-  dependencies:
-    "@size-limit/esbuild" "12.0.1"
-    "@size-limit/file" "12.0.1"
-    size-limit "12.0.1"
+"@size-limit/file@^12.0.0":
+  version "12.1.0"
+  resolved "https://registry.yarnpkg.com/@size-limit/file/-/file-12.1.0.tgz#3e0740e98cbb5c46c7e53939a37df5de68269fe2"
+  integrity sha512-eGwDcIufnNnvJRzv3liDOn6MAOGgmOTUdpeGQ2KuRTlgIgO54AJH1ilvktlJc6PIjNfwpYY0dOGyap1QgM1swQ==
 
 "@symfony/stimulus-testing@^2.0.1":
   version "2.1.0"
@@ -5866,7 +5857,7 @@ sisteransi@^1.0.5:
   resolved "https://registry.yarnpkg.com/sisteransi/-/sisteransi-1.0.5.tgz#134d681297756437cc05ca01370d3a7a571075ed"
   integrity sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==
 
-size-limit@12.0.1, size-limit@^12.0.1:
+size-limit@^12.0.1:
   version "12.0.1"
   resolved "https://registry.yarnpkg.com/size-limit/-/size-limit-12.0.1.tgz#521737c1ab57e5b271c7e7f1e286bce61d69fd06"
   integrity sha512-vuFj+6lDOoBJQu6OLhcMQv7jnbXjuoEn4WsQHlSLOV/8EFfOka/tfjtLQ/rZig5Gagi3R0GnU/0kd4EY/y2etg==
