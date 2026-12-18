@@ -35,11 +35,11 @@
         "@hotwired/stimulus": "^3.0.1"
     },
     "devDependencies": {
-        "@babel/cli": "^7.22.9",
-        "@babel/core": "^7.22.9",
+        "@babel/cli": "^8.0.0",
+        "@babel/core": "^8.0.0",
         "@babel/plugin-proposal-class-properties": "^7.16.7",
-        "@babel/plugin-transform-runtime": "^7.18.2",
-        "@babel/preset-env": "^7.18.2",
+        "@babel/plugin-transform-runtime": "^8.0.0",
+        "@babel/preset-env": "^8.0.0",
         "@eslint/compat": "^2.0.0",
         "@eslint/eslintrc": "^3.3.5",
         "@eslint/js": "^10.0.0",
